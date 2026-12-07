@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import api from '../api/axios';
 
 const STATUS_COLOR = {
@@ -25,7 +26,7 @@ export default function Orders() {
     <div className="page">
       <h2>My Orders</h2>
       {orders.length === 0 ? (
-        <div className="empty">No orders yet. <a href="/products">Start shopping</a></div>
+        <div className="empty">No orders yet. <Link to="/products">Start shopping</Link></div>
       ) : (
         <div className="orders-list">
           {orders.map(order => (

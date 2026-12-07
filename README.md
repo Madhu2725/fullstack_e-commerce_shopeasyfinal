@@ -4,15 +4,15 @@
 
 | Service | URL |
 |---|---|
-| **Frontend** | https://shopease-frontend.vercel.app *(replace after deploy)* |
-| **Backend API** | https://shopease-backend.onrender.com *(replace after deploy)* |
+| **Frontend** | https://madhu2725.github.io/fullstack_e-commerce_shopeasyfinal-/ |
+| **Backend API** | https://shopease-backend.onrender.com |
 
 ## 🔗 Source Code
 
 | Repo | URL |
 |---|---|
-| **Frontend** | https://github.com/your-username/shopease-frontend |
-| **Backend** | https://github.com/your-username/shopease-backend |
+| **Frontend** | https://github.com/Madhu2725/fullstack_e-commerce_shopeasyfinal- |
+| **Backend** | https://github.com/Madhu2725/shopeasy_backend- |
 
 ---
 
@@ -38,7 +38,7 @@
 | Frontend | React 18, Vite, React Router v6, Axios |
 | Backend | Node.js, Express, MongoDB, Mongoose |
 | Auth | JWT + bcryptjs |
-| Deployment | Vercel (frontend), Render (backend), MongoDB Atlas (DB) |
+| Deployment | GitHub Pages (frontend), Render (backend), MongoDB Atlas (DB) |
 
 ---
 
@@ -76,17 +76,17 @@ db.users.updateOne({ email: "your@email.com" }, { $set: { role: "admin" } })
 ## Deployment Guide
 
 ### Backend → Render.com
-1. Push `backend/` folder to a GitHub repo
-2. Create new **Web Service** on [render.com](https://render.com)
-3. Set environment variables: `MONGO_URI`, `JWT_SECRET`, `CLIENT_ORIGIN`
-4. Deploy — copy the URL
+1. Create a **Web Service** on [render.com](https://render.com) connected to the backend repository above.
+2. Leave the Root Directory blank, use `npm ci` as the build command, and `npm start` as the start command.
+3. Set `MONGO_URI`, `JWT_SECRET`, and `CLIENT_ORIGIN` in the service environment. For a GitHub Pages site, `CLIENT_ORIGIN` is `https://<username>.github.io`.
+4. Deploy and verify `https://<your-render-service>.onrender.com/api/health`.
 
-### Frontend → Vercel
-1. Push `frontend/` folder to a GitHub repo
-2. Import on [vercel.com](https://vercel.com)
-3. Set env variable: `VITE_API_URL=https://your-render-url.onrender.com/api`
-4. Deploy — copy the URL
-5. Update backend `CLIENT_ORIGIN` with the Vercel URL
+GitHub Pages hosts only the frontend; it does not run this Express backend. The backend must be deployed separately.
+
+### Frontend → GitHub Pages
+1. In the repository's **Settings → Pages**, set the source to **GitHub Actions**.
+2. Push to the `master` branch or run the **Deploy GitHub Pages** workflow manually. It builds the `frontend/` folder and deploys it to Pages.
+3. If your Render URL differs, set the Actions repository variable `VITE_API_URL` to the URL ending in `/api`.
 
 ### Database → MongoDB Atlas
 1. Create free cluster at [mongodb.com/atlas](https://mongodb.com/atlas)

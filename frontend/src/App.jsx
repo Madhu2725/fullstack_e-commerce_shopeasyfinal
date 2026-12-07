@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, HashRouter, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
 import { CartProvider } from './context/CartContext';
 import { WishlistProvider } from './context/WishlistContext';
@@ -16,9 +16,11 @@ import Wishlist from './pages/Wishlist';
 import Profile from './pages/Profile';
 import AdminDashboard from './pages/AdminDashboard';
 
+const AppRouter = import.meta.env.BASE_URL === '/' ? BrowserRouter : HashRouter;
+
 export default function App() {
   return (
-    <BrowserRouter>
+    <AppRouter>
       <AuthProvider>
         <ToastProvider>
           <CartProvider>
@@ -40,6 +42,6 @@ export default function App() {
           </CartProvider>
         </ToastProvider>
       </AuthProvider>
-    </BrowserRouter>
+    </AppRouter>
   );
 }

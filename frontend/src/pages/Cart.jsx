@@ -1,5 +1,5 @@
 import { useCart } from '../context/CartContext';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import api from '../api/axios';
 
 export default function Cart() {
@@ -27,7 +27,7 @@ export default function Cart() {
     return (
       <div className="page">
         <h2>Your Cart</h2>
-        <div className="empty">Your cart is empty. <a href="/products">Shop now</a></div>
+        <div className="empty">Your cart is empty. <Link to="/products">Shop now</Link></div>
       </div>
     );
   }
