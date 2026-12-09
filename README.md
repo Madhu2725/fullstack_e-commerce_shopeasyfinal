@@ -4,14 +4,14 @@
 
 | Service | URL |
 |---|---|
-| **Frontend** | https://madhu2725.github.io/fullstack_e-commerce_shopeasyfinal-/ |
+| **Frontend** | https://madhu2725.github.io/fullstack_e-commerce_shopeasyfinal/ |
 | **Backend API** | https://shopease-backend.onrender.com |
 
 ## 🔗 Source Code
 
 | Repo | URL |
 |---|---|
-| **Full project** | https://github.com/Madhu2725/fullstack_e-commerce_shopeasyfinal- |
+| **Full project** | https://github.com/Madhu2725/fullstack_e-commerce_shopeasyfinal |
 
 ---
 
@@ -84,7 +84,7 @@ GitHub Pages hosts only the frontend; it does not run this Express backend. The 
 
 ### Frontend → GitHub Pages
 1. In the repository's **Settings → Pages**, set the source to **GitHub Actions**.
-2. Push to the `master` branch or run the **Deploy GitHub Pages** workflow manually. It builds the `frontend/` folder and deploys it to Pages.
+2. Push to the `main` branch or run the **Deploy GitHub Pages** workflow manually. It builds the `frontend/` folder and deploys it to Pages.
 3. If your Render URL differs, set the Actions repository variable `VITE_API_URL` to the URL ending in `/api`.
 
 ### Database → MongoDB Atlas
