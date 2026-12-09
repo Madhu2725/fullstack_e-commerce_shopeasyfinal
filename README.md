@@ -11,8 +11,7 @@
 
 | Repo | URL |
 |---|---|
-| **Frontend** | https://github.com/Madhu2725/fullstack_e-commerce_shopeasyfinal- |
-| **Backend** | https://github.com/Madhu2725/shopeasy_backend- |
+| **Full project** | https://github.com/Madhu2725/fullstack_e-commerce_shopeasyfinal- |
 
 ---
 
@@ -76,8 +75,8 @@ db.users.updateOne({ email: "your@email.com" }, { $set: { role: "admin" } })
 ## Deployment Guide
 
 ### Backend → Render.com
-1. Create a **Web Service** on [render.com](https://render.com) connected to the backend repository above.
-2. Leave the Root Directory blank, use `npm ci` as the build command, and `npm start` as the start command.
+1. Create a **Web Service** on [render.com](https://render.com) connected to the full project repository above.
+2. Set the Root Directory to `backend`, use `npm ci` as the build command, and `npm start` as the start command.
 3. Set `MONGO_URI`, `JWT_SECRET`, and `CLIENT_ORIGIN` in the service environment. For a GitHub Pages site, `CLIENT_ORIGIN` is `https://<username>.github.io`.
 4. Deploy and verify `https://<your-render-service>.onrender.com/api/health`.
 
