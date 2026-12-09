@@ -87,6 +87,11 @@ GitHub Pages hosts only the frontend; it does not run this Express backend. The 
 2. Push to the `main` branch or run the **Deploy GitHub Pages** workflow manually. It builds the `frontend/` folder and deploys it to Pages.
 3. If your Render URL differs, set the Actions repository variable `VITE_API_URL` to the URL ending in `/api`.
 
+### Frontend → Netlify
+1. Import this repository into Netlify.
+2. Netlify reads `netlify.toml` to build from `frontend/` and publish `dist/`.
+3. Set the Netlify environment variable `VITE_API_URL` to your backend URL ending in `/api`.
+
 ### Database → MongoDB Atlas
 1. Create free cluster at [mongodb.com/atlas](https://mongodb.com/atlas)
 2. Get connection string → set as `MONGO_URI` in Render
